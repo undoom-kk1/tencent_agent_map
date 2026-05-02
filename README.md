@@ -1,3 +1,5 @@
+# tencent_map_agent
+
 # ✈️ AI智能旅行规划助手
 
 这是一个前端基于 Uniapp、Vue3、TS、Pinia、uview-plus、Websocket，后端基于 Python、FastAPI、SQLite 等框架及语言并结合 LangGraph、LangChain 大模型框架以及阿里云百炼 MCP、腾讯地图 LBS MCP、腾讯云语音识别等技术实现的 AI 智能旅行规划助手。
@@ -13,8 +15,8 @@
 - 保留和区分每个账号的对话记录
 
 <div align="center">
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E7%99%BB%E9%99%86.png?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E9%80%80%E5%87%BA.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E7%99%BB%E9%99%86.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E9%80%80%E5%87%BA.png?raw=true" width="250"/>
 </div>
 
 ### 💬 流式输出回复
@@ -28,9 +30,9 @@
 - 发送消息自动滚动到底部
 
 <div align="center">
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E5%9B%BE%E6%96%87%E5%B9%B6%E8%8C%82.png?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E5%9C%B0%E5%9B%BE.png?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E6%B5%81%E5%BC%8F%E8%BE%93%E5%87%BA.gif?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E5%9B%BE%E6%96%87%E5%B9%B6%E8%8C%82.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E5%9C%B0%E5%9B%BE.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E6%B5%81%E5%BC%8F%E8%BE%93%E5%87%BA.gif?raw=true" width="250"/>
 </div>
 
 ### 🗂️ 历史对话管理
@@ -40,7 +42,7 @@
 - 左滑 item 点击删除对话
 
 <div align="center">
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E5%8E%86%E5%8F%B2%E5%AF%B9%E8%AF%9D%E7%AE%A1%E7%90%86.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E5%8E%86%E5%8F%B2%E5%AF%B9%E8%AF%9D%E7%AE%A1%E7%90%86.png?raw=true" width="250"/>
 </div>
 
 ### 🌈 新对话页面提问推荐卡片
@@ -50,9 +52,9 @@
 - 点击提问推荐卡片，快速问答
 
 <div align="center">
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E6%96%B0%E5%AF%B9%E8%AF%9D.png?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E6%96%B0%E5%AF%B9%E8%AF%9D.gif?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E5%BF%AB%E9%80%9F%E6%8F%90%E9%97%AE.gif?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E6%96%B0%E5%AF%B9%E8%AF%9D.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E6%96%B0%E5%AF%B9%E8%AF%9D.gif?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E5%BF%AB%E9%80%9F%E6%8F%90%E9%97%AE.gif?raw=true" width="250"/>
 </div>
 
 ### 🎤 实时语音识别
@@ -62,9 +64,9 @@
 - 长按+移出按钮范围+松手取消本次语音
 
 <div align="center">
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E8%AF%AD%E9%9F%B3.png?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E6%9D%BE%E6%89%8B%E5%8F%96%E6%B6%88.png?raw=true" width="250"/>
-    <img src="https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/images/%E8%AF%AD%E9%9F%B3.gif?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E8%AF%AD%E9%9F%B3.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E6%9D%BE%E6%89%8B%E5%8F%96%E6%B6%88.png?raw=true" width="250"/>
+    <img src="https://github.com/kk520879/tencent_map_agent/blob/main/images/%E8%AF%AD%E9%9F%B3.gif?raw=true" width="250"/>
 </div>
 
 ## 🛠️ 技术架构
@@ -126,8 +128,8 @@
 #### 1. 克隆项目
 
 ```bash
-git clone https://github.com/Jevon-Zhong/agent-trip-planner.git
-cd agent-trip-planner
+git clone https://github.com/kk520879/tencent_map_agent.git
+cd tencent_map_agent
 ```
 
 #### 2. 运行 agent-server
@@ -214,8 +216,6 @@ pnpm run dev:mp-weixin
 
 ## 🔑 License
 
-本项目采用 [MIT License](https://github.com/Jevon-Zhong/agent-trip-planner/blob/main/LICENSE) 开源协议。
+本项目采用 [MIT License](https://github.com/kk520879/tencent_map_agent/blob/main/LICENSE) 开源协议。
 
 你可以自由地使用、修改、分发本项目，但是禁止商业化。
-
-"# tencent_map_agent"  
